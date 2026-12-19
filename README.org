@@ -4,6 +4,6 @@ Common Lisp library with basic functions for matrices.
 
 |---------+---------------------------------------------------|
 | source  | git:https://codeberg.org/glv/cl-simple-matrix.git |
-| commit  | b32e7b2                                           |
+| commit  | 27f570b                                           |
 | systems | simple-matrix                                     |
 |---------+---------------------------------------------------|
